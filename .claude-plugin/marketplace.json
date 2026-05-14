@@ -1,0 +1,22 @@
+{
+  "name": "aesthetic-foundations",
+  "owner": {
+    "name": "caoxg",
+    "email": "xiaogang@gmail.com"
+  },
+  "metadata": {
+    "description": "General aesthetic judgment skill for Claude Code — drawing on painting, photography, graphic design, and Eastern visual tradition. Activates when reviewing UI, making typography/color/layout/spacing decisions, or evaluating visual quality.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "aesthetic-foundations",
+      "description": "Inject aesthetic principles from painting/photography/graphic design/Eastern visual tradition into any design judgment. Loads composition + color theory + grid + Gestalt + ma + 18 masters as a critique framework, not a web framework.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/aesthetic-foundations"
+      ]
+    }
+  ]
+}
